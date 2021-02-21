@@ -58,5 +58,5 @@
 
 ## Protocol diagaramm
 
-![diagramm](https://i.ibb.co/Xxh3BNt/Voting-V3.png)
+![diagramm](https://i.ibb.co/5Fn3M87/Voting-V3-1.png)
 
