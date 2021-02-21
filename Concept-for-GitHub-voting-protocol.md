@@ -1,4 +1,3 @@
-# Concept for GitHub voting protocol
 
 
 ### Rolls:
