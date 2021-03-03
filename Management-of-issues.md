@@ -1,3 +1,5 @@
+
+***
 # Management of issues
 
 To manage the issues first choose the repository out of the repository list. this will show the option "Issues" and "Polls".
