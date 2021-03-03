@@ -2,8 +2,8 @@
 
 ## Login
 
-deVote uses the GitHub APIs OAuth function to enable a secure way of loging in with your GitHub login credentials.
-Succesfully login creates a direct connection to a GitHub account.
+deVote uses the GitHub APIs OAuth function to enable a secure way of loging in with GitHub login credentials.
+Succesfully login creates a direct connection to the GitHub account.
 
 ![diagramm](https://i.ibb.co/rvT3Swv/1-sign-in-view.png)
 ![diagramm](https://i.ibb.co/bHRDkgT/signin.png)
@@ -21,7 +21,7 @@ The Developer Token is saved persistently, making this step only necessary on th
 
 ## Generating Keys
 
-In a final step it is necessary to generate your own keys in your wallet. To access the wallet click on the button titles "Wallet" in the main menu.
+In a final step it is necessary to generate your own keys in your wallet. To access the wallet click on the button titled "Wallet" in the main menu.
 After pressing the "Generate keys" button the keys the will appear below. Like the Developer Token they keys are saved persistently.
 
 ![diagramm](https://i.ibb.co/TMWPbCL/1-wallet-view.png)
