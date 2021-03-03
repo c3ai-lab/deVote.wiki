@@ -18,6 +18,6 @@ Claiming the issue will remove it from the list until either the developer gets 
 ![diagramm](https://i.ibb.co/fC5xbHB/2-issue-staking.png)
 
 
-If the chosen issue doesn't have an active bounty and the logged in GitHub account has the necessary administrator priviledges there will be an option to create a new bounty for the issue instead.
+If the chosen issue doesn't have an active bounty and the logged-in GitHub account has the necessary administrator privileges there will be an option to create a new bounty for the issue instead.
 
 ![diagramm](https://i.ibb.co/XsdDk2w/2-issue-actions-base.png)
