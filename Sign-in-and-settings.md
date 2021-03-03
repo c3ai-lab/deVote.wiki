@@ -6,7 +6,7 @@ deVote uses the GitHub APIs OAuth function to enable a secure way of loging in w
 Succesfully login creates a direct connection to a GitHub account.
 
 ![diagramm](https://i.ibb.co/rvT3Swv/1-sign-in-view.png)
-![diagramm](https://i.ibb.co/4ZYB28D/1-github-sign-in.png)
+![diagramm](https://i.ibb.co/Hgb9VRT/1-github-sign-in.png)
 
 ### Saving Git Hub Developer Token
 
