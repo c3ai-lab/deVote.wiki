@@ -10,5 +10,4 @@ Choosing the "Open pull request" option opens a new browsertab with the Github r
 If the logged in GitHub account was also the one who claimed the issue as developer an additional option will appear to submit his solution as a pull request ID.
 
 ![diagramm](https://i.ibb.co/pyXk7wK/3-poll-voting.png)
-
 ![diagramm](https://i.ibb.co/pvbtGcq/3-poll-actions-base.png)
