@@ -24,4 +24,4 @@ After pressing the "Generate keys" button the keys the will appear below. Like t
 
 ![diagramm](https://i.ibb.co/TMWPbCL/1-wallet-view.png)
 
-###After those 3 steps deVote is ready to be used.
+### After those 3 steps deVote is ready to be used.
