@@ -45,17 +45,16 @@
 
 **Pull-Request got accepted:**
 
-* The majority of the community voted to accept the pull request. The developer and the community members that vote for the pull request share the knowledge tokens thta got staked against the winning pull request
-* The developer get a fixed percentual share of the KTs, the community shares the rest based on how much they staked themself
-* The developer gets the entire bounty as reward for fixing the issue
+* The majority of the community voted to accept the pull request. The community members that voted for the pull request share the Ether that got staked against the winning pull request
+* The developer gets the entire bounty as a reward for fixing the issue
 
 **Pull-Request got denied:**
-* The majority of the community voted against the pull request. The community members who voted **for** the denied pull request loose their KTs to the members who voted against it
-* The developer looses his colleteral fee, which is then added to the bounty
+* The majority of the community voted against the pull request. The community members who voted **for** the denied pull request lose their Ether to the members who voted against it
+* The developer loses his collateral fee, which is then added to the bounty
 * The issue is set back to the claiming phase
 
 
-## Protocol diagaramm
+## Protocol diagram
 
 ![diagramm](https://i.ibb.co/5Fn3M87/Voting-V3-1.png)
 
